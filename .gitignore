@@ -73,3 +73,16 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+*.txt
+!README.*
+
+# IDE
+.vscode/
